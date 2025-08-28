@@ -1,0 +1,1334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Start of HubSpot Embed Code -->
+<script type="text/javascript" id="hs-script-loader" async defer src="//js-na1.hs-scripts.com/243596963.js"></script>
+<!-- End of HubSpot Embed Code -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trusted Solutions Canada | Empowering Businesses with Technology</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-dark: #0a0a1a;
+            --secondary-dark: #12122a;
+            --primary-glow: #8a2be2;
+            --secondary-glow: #ff00ff;
+            --accent-glow: #4b0082;
+            --text-primary: #ffffff;
+            --text-secondary: #e0e0e0;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--primary-dark);
+            color: var(--text-primary);
+            line-height: 1.6;
+            overflow-x: hidden;
+            background-image: 
+                radial-gradient(circle at 10% 20%, rgba(138, 43, 226, 0.1) 0%, transparent 20%),
+                radial-gradient(circle at 90% 80%, rgba(255, 0, 255, 0.1) 0%, transparent 20%);
+        }
+
+        h1, h2, h3, h4, h5 {
+            font-family: 'Orbitron', sans-serif;
+            font-weight: 700;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        section {
+            padding: 80px 0;
+        }
+
+        /* Header & Navigation */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            backdrop-filter: blur(10px);
+            background: rgba(10, 10, 26, 0.8);
+            border-bottom: 1px solid rgba(138, 43, 226, 0.3);
+            padding: 15px 0;
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.8rem;
+            font-weight: 900;
+            color: var(--text-primary);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+        }
+
+        .logo span {
+            color: var(--primary-glow);
+            text-shadow: 0 0 10px var(--primary-glow);
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+        }
+
+        .nav-menu li {
+            margin-left: 30px;
+        }
+
+        .nav-menu a {
+            color: var(--text-primary);
+            text-decoration: none;
+            font-size: 1rem;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .nav-menu a:after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: linear-gradient(90deg, var(--primary-glow), var(--secondary-glow));
+            transition: width 0.3s ease;
+        }
+
+        .nav-menu a:hover {
+            color: var(--primary-glow);
+            text-shadow: 0 0 10px var(--primary-glow);
+        }
+
+        .nav-menu a:hover:after {
+            width: 100%;
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--text-primary);
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+     .hero {
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(rgba(10, 10, 26, 0.8), rgba(18, 18, 42, 0.8)), 
+                  url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1800&q=80') no-repeat center center;
+      background-size: cover;
+    }
+
+
+        .hero-content {
+            max-width: 800px;
+            z-index: 1;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            background: linear-gradient(90deg, #ffffff, var(--primary-glow), var(--secondary-glow));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            animation: glow 3s infinite alternate;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            color: var(--text-secondary);
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background: linear-gradient(90deg, var(--primary-glow), var(--secondary-glow));
+            color: white;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 0 15px rgba(138, 43, 226, 0.5);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn:before {
+            content: '';
+            position: absolute;
+            top: -2px;
+            left: -2px;
+            right: -2px;
+            bottom: -2px;
+            z-index: -1;
+            background: linear-gradient(90deg, var(--primary-glow), var(--secondary-glow), var(--primary-glow));
+            border-radius: 30px;
+            animation: glowing 1.5s infinite;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 0 25px rgba(138, 43, 226, 0.8);
+        }
+
+        /* About Section */
+        .about {
+            background-color: var(--secondary-dark);
+            position: relative;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 60px;
+            font-size: 2.5rem;
+            color: var(--text-primary);
+            position: relative;
+        }
+
+        .section-title:after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background: linear-gradient(90deg, var(--primary-glow), var(--secondary-glow));
+        }
+
+        .about-content {
+            display: flex;
+            align-items: center;
+            gap: 50px;
+        }
+
+        .about-text {
+            flex: 1;
+        }
+
+        .about-icons {
+            flex: 1;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+        }
+
+        .icon-box {
+            text-align: center;
+            padding: 30px;
+            background: rgba(10, 10, 26, 0.5);
+            border-radius: 10px;
+            backdrop-filter: blur(5px);
+            border: 1px solid rgba(138, 43, 226, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        .icon-box:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 0 20px rgba(138, 43, 226, 0.4);
+            border-color: var(--primary-glow);
+        }
+
+        .icon-box i {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            color: var(--primary-glow);
+            text-shadow: 0 0 10px var(--primary-glow);
+        }
+
+   
+
+        /* Industries Section */
+        .industries {
+            background-color: var(--secondary-dark);
+            position: relative;
+        }
+
+        .industries-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+        }
+
+        .industry-item {
+            text-align: center;
+            padding: 30px 20px;
+            background: rgba(10, 10, 26, 0.5);
+            border-radius: 10px;
+            backdrop-filter: blur(5px);
+            border: 1px solid rgba(138, 43, 226, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        .industry-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 0 20px rgba(138, 43, 226, 0.4);
+            border-color: var(--primary-glow);
+        }
+
+        .industry-item i {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            color: var(--primary-glow);
+            text-shadow: 0 0 10px var(--primary-glow);
+        }
+
+        /* Blog Section */
+        .blog {
+            position: relative;
+        }
+
+        .blog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .blog-card {
+            background: rgba(10, 10, 26, 0.5);
+            border-radius: 15px;
+            overflow: hidden;
+            backdrop-filter: blur(5px);
+            border: 1px solid rgba(138, 43, 226, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        .blog-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 0 25px rgba(138, 43, 226, 0.4);
+            border-color: var(--primary-glow);
+        }
+
+        .blog-img {
+            height: 200px;
+            background: linear-gradient(45deg, var(--primary-glow), var(--secondary-glow));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .blog-content {
+            padding: 20px;
+        }
+
+        .blog-content h3 {
+            margin-bottom: 10px;
+            font-size: 1.3rem;
+        }
+
+        .blog-content a {
+            color: var(--primary-glow);
+            text-decoration: none;
+            font-weight: 600;
+            display: inline-block;
+            margin-top: 15px;
+            position: relative;
+        }
+
+        .blog-content a:after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background: var(--primary-glow);
+            transform: scaleX(0);
+            transform-origin: right;
+            transition: transform 0.3s ease;
+        }
+
+        .blog-content a:hover:after {
+            transform: scaleX(1);
+            transform-origin: left;
+        }
+
+        /* Contact Section */
+        .contact {
+            background-color: var(--secondary-dark);
+            position: relative;
+        }
+
+        .contact-container {
+            display: flex;
+            gap: 50px;
+        }
+
+        .contact-info {
+            flex: 1;
+        }
+
+        .contact-form {
+            flex: 1;
+        }
+
+        .info-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 25px;
+        }
+
+        .info-item i {
+            font-size: 1.5rem;
+            color: var(--primary-glow);
+            margin-right: 15px;
+            text-shadow: 0 0 10px var(--primary-glow);
+        }
+
+        .map-placeholder {
+            height: 200px;
+            background: rgba(10, 10, 26, 0.5);
+            border-radius: 10px;
+            margin-top: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid var(--primary-glow);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .map-placeholder:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(45deg, transparent, rgba(138, 43, 226, 0.1), transparent);
+            animation: mapGlow 2s infinite alternate;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px 15px;
+            background: rgba(10, 10, 26, 0.5);
+            border: 1px solid rgba(138, 43, 226, 0.3);
+            border-radius: 5px;
+            color: var(--text-primary);
+            font-family: 'Poppins', sans-serif;
+            transition: all 0.3s ease;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary-glow);
+            box-shadow: 0 0 10px rgba(138, 43, 226, 0.3);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--primary-dark);
+            padding: 60px 0 30px;
+            border-top: 1px solid rgba(138, 43, 226, 0.3);
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-logo {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.8rem;
+            font-weight: 900;
+            color: var(--text-primary);
+            margin-bottom: 20px;
+            display: inline-block;
+        }
+
+        .footer-logo span {
+            color: var(--primary-glow);
+            text-shadow: 0 0 10px var(--primary-glow);
+        }
+
+        .footer-links h4 {
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .footer-links h4:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 40px;
+            height: 2px;
+            background: linear-gradient(90deg, var(--primary-glow), var(--secondary-glow));
+        }
+
+        .footer-links ul {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+
+        .footer-links a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--primary-glow);
+            text-shadow: 0 0 10px var(--primary-glow);
+            padding-left: 5px;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .social-icons a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: rgba(10, 10, 26, 0.5);
+            color: var(--text-primary);
+            text-decoration: none;
+            transition: all 0.3s ease;
+            border: 1px solid rgba(138, 43, 226, 0.3);
+        }
+
+        .social-icons a:hover {
+            background: linear-gradient(90deg, var(--primary-glow), var(--secondary-glow));
+            transform: translateY(-5px);
+            box-shadow: 0 0 15px rgba(138, 43, 226, 0.5);
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(138, 43, 226, 0.3);
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+
+        /* Animations */
+        @keyframes glow {
+            0% {
+                text-shadow: 0 0 5px var(--primary-glow);
+            }
+            100% {
+                text-shadow: 0 0 20px var(--primary-glow), 0 0 30px var(--secondary-glow);
+            }
+        }
+
+        @keyframes glowing {
+            0% {
+                opacity: 0.6;
+            }
+            50% {
+                opacity: 1;
+            }
+            100% {
+                opacity: 0.6;
+            }
+        }
+
+        @keyframes mapGlow {
+            0% {
+                opacity: 0.3;
+            }
+            100% {
+                opacity: 0.7;
+            }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .hero h1 {
+                font-size: 2.8rem;
+            }
+            
+            .about-content {
+                flex-direction: column;
+            }
+            
+            .contact-container {
+                flex-direction: column;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-menu {
+                position: fixed;
+                top: 70px;
+                left: -100%;
+                flex-direction: column;
+                background: rgba(10, 10, 26, 0.95);
+                width: 100%;
+                text-align: center;
+                transition: 0.3s;
+                box-shadow: 0 10px 27px rgba(0, 0, 0, 0.05);
+                backdrop-filter: blur(10px);
+                padding: 20px 0;
+            }
+
+            .nav-menu.active {
+                left: 0;
+            }
+
+            .nav-menu li {
+                margin: 20px 0;
+            }
+
+            .mobile-menu-btn {
+                display: block;
+            }
+
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+            
+            .hero p {
+                font-size: 1rem;
+            }
+            
+            .section-title {
+                font-size: 2rem;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+            
+            .btn {
+                padding: 10px 20px;
+            }
+            
+            .about-icons {
+                grid-template-columns: 1fr;
+            }
+        }
+
+
+        @media (max-width: 768px) {
+  .header-container {
+    padding: 0 15px; /* Adjust container padding if needed */
+  }
+  
+  .mobile-menu-btn {
+    margin-left: 0;
+    padding: 5px 10px;
+    /* Ensure no extra spacing */
+  }
+}
+/* WhatsApp Float Button */
+.whatsapp-float {
+  position: fixed;       /* hamesha screen pe chipka rahega */
+  bottom: 20px;          /* neeche se distance */
+  left: 20px;            /* 👈 left side pe fix */
+  width: 56px;
+  height: 56px;
+  background-color: #25D366;  /* WhatsApp green */
+  color: white;
+  border-radius: 50%;
+  text-align: center;
+  font-size: 28px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  z-index: 999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  animation: pulse 2s ease infinite; /* glow/pulse animation */
+}
+
+/* Optional pulse animation */
+@keyframes pulse {
+  0% { transform: scale(1); box-shadow: 0 0 0 rgba(37, 211, 102, 0.6); }
+  50% { transform: scale(1.08); box-shadow: 0 0 20px rgba(37, 211, 102, 0.6); }
+  100% { transform: scale(1); box-shadow: 0 0 0 rgba(37, 211, 102, 0.6); }
+}
+
+
+  .whatsapp-float:hover {
+    background-color: #1ebd5a;
+    transform: scale(1.1);
+    animation: none;
+    cursor: pointer;
+  }
+
+    </style>
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">Trusted<span>Solutions</span></a>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <ul class="nav-menu" id="navMenu">
+                      <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="services.html">Services</a></li>
+         <li><a href="projects.html">Projects</a></li>
+        <li><a href="faq.html" class="active">FAQ</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-content" style="margin-top: 20px;">
+            <h1>Empowering Businesses with Technology You Can Trust</h1>
+            <p>Trusted Solutions Canada – Your Partner in Innovation & Digital Transformation</p>
+            <a href="projects.html" class="btn">Explore Our Projects</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2 class="section-title">About Us</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Trusted Solutions Canada is a leading technology consultancy dedicated to empowering businesses with cutting-edge solutions. With decades of combined experience, our team of experts delivers innovative strategies that drive growth and digital transformation.</p>
+                    <p>We pride ourselves on building long-term partnerships based on trust, excellence, and measurable results. Our approach combines technical expertise with business acumen to create solutions that address your unique challenges and opportunities.</p>
+                </div>
+                <div class="about-icons">
+                    <div class="icon-box">
+                        <i class="fas fa-shield-alt"></i>
+                        <h3>Trust & Security</h3>
+                        <p>Your data's security is our top priority</p>
+                    </div>
+                    <div class="icon-box">
+                        <i class="fas fa-rocket"></i>
+                        <h3>Innovation</h3>
+                        <p>Staying ahead of technological trends</p>
+                    </div>
+                    <div class="icon-box">
+                        <i class="fas fa-cogs"></i>
+                        <h3>Integration</h3>
+                        <p>Seamless implementation of solutions</p>
+                    </div>
+                    <div class="icon-box">
+                        <i class="fas fa-handshake"></i>
+                        <h3>Partnership</h3>
+                        <p>Long-term relationships for continued success</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</section>
+
+<!-- Services -->
+<section class="section" id="services" style="padding:100px 0; background:linear-gradient(180deg,#0a0e23,#12173a);">
+  <div class="wrap">
+    <h2 class="section-title" style="font-size:2.6rem; background:linear-gradient(90deg,#00f7ff,#9d00ff); -webkit-background-clip:text; color:transparent; margin-bottom:20px; letter-spacing:1px; text-transform:uppercase;">Our Digital Services</h2>
+    <p class="section-lead" style="color:rgba(255,255,255,0.75); max-width:780px; margin:0 auto 50px; font-size:1.2rem;">Transforming businesses with stylish, future-ready solutions — from websites to AI automation.</p>
+    
+    <div class="services-grid" style="display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:28px; padding: 25px;">
+      
+      <!-- Stylish Card Template -->
+      <article class="card service-card" style="background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.15); border-radius:20px; overflow:hidden; box-shadow:0 10px 25px rgba(0,0,0,0.35); transition:all .35s ease;">
+        <div style="position:relative; overflow:hidden;">
+          <img src="smartweb.jpg" alt="Smart Website Development" style="width:100%; height:200px; object-fit:cover; transition:transform .6s ease;">
+          <div style="position:absolute; inset:0; background:linear-gradient(to top,rgba(0,0,0,0.6),rgba(0,0,0,0));"></div>
+        </div>
+        <div style="padding:22px; transition:all .3s ease;">
+          <h3 style="color:#fff; margin-bottom:14px; font-size:1.3rem;">Smart Website Development</h3>
+          <ul style="color:rgba(255,255,255,0.85); padding-left:18px; margin-bottom:16px; line-height:1.65; font-size:0.95rem;">
+<li>Pick a related template</li>
+<li>We customize to your business</li>
+<li>Mobile Responsive</li>
+<li>Basic SEO setup</li>
+<li><span style="color: #ce0808;">Free</span> AI ChatBot🤖 — up to 1,000 replies/month</li>
+<li><span style="color: #ce0808;">Free</span> HubSpot Live Chat</li>
+<li><span style="color: #ce0808;">Free</span> HubSpot Contact Forms</li>
+<li><span style="color: #ce0808;">Free</span> Meeting scheduler</li>
+<li><span style="color: #ce0808;">Free</span> 3 Business Promotional Videos</li>
+<li><span style="color: #ce0808;">Free</span> 3 Business Posters</li>
+<li><span style="color: #ce0808;">Free</span> 3 Business Card Designs</li>
+
+          </ul>
+          <a href="services.html" style="display:inline-block; margin-top:10px; padding:10px 18px; border-radius:999px; background:linear-gradient(90deg,#00f7ff,#9d00ff); color:#0a0e23; font-weight:600; text-decoration:none; transition:all .3s ease;">Learn more →</a>
+        </div>
+      </article>
+
+      <!-- Dedicated Website -->
+      <article class="card service-card" style="background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.15); border-radius:20px; overflow:hidden; box-shadow:0 10px 25px rgba(0,0,0,0.35); transition:all .35s ease;">
+        <div style="position:relative; overflow:hidden;">
+          <img src="dedicatedweb.jpg" alt="Dedicated Website Development" style="width:100%; height:200px; object-fit:cover; transition:transform .6s ease;">
+          <div style="position:absolute; inset:0; background:linear-gradient(to top,rgba(0,0,0,0.6),rgba(0,0,0,0));"></div>
+        </div>
+        <div style="padding:22px;">
+          <h3 style="color:#fff; margin-bottom:14px; font-size:1.3rem;">Dedicated Website Development</h3>
+          <ul style="color:rgba(255,255,255,0.85); padding-left:18px; margin-bottom:16px; line-height:1.65; font-size:0.95rem;">
+<li>Custom-built from scratch</li>
+<li>We Build as you want us to build</li>
+<li>Mobile Responsive</li>
+<li>Basic SEO setup</li>
+<li><span style="color: #ce0808;">Free</span> AI ChatBot🤖 — up to 1,000 replies/month</li>
+<li><span style="color: #ce0808;">Free</span> HubSpot Live Chat</li>
+<li><span style="color: #ce0808;">Free</span> HubSpot Contact Forms</li>
+<li><span style="color: #ce0808;">Free</span> Meeting scheduler</li>
+<li><span style="color: #ce0808;">Free</span> 3 Business Promotional Videos</li>
+<li><span style="color: #ce0808;">Free</span> 3 Business Posters</li>
+<li><span style="color: #ce0808;">Free</span> 3 Business Card Designs</li>
+          </ul>
+          <a href="services.html" style="display:inline-block; margin-top:10px; padding:10px 18px; border-radius:999px; background:linear-gradient(90deg,#00f7ff,#9d00ff); color:#0a0e23; font-weight:600; text-decoration:none; transition:all .3s ease;">Learn more →</a>
+        </div>
+      </article>
+
+      <!-- AI Chatbot -->
+        <article class="card service-card" style="background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.15); border-radius:20px; overflow:hidden; box-shadow:0 10px 25px rgba(0,0,0,0.35); transition:all .35s ease;">
+        <div style="position:relative; overflow:hidden;">
+          <img src="Additional services.jpg" alt="Dedicated Website Development" style="width:100%; height:200px; object-fit:cover; transition:transform .6s ease;">
+          <div style="position:absolute; inset:0; background:linear-gradient(to top,rgba(0,0,0,0.6),rgba(0,0,0,0));"></div>
+        </div>
+        <div style="padding:22px;">
+          <h3 style="color:#fff; margin-bottom:14px; font-size:1.3rem;">Other Services</h3>
+          <ul style="color:rgba(255,255,255,0.85); padding-left:18px; margin-bottom:16px; line-height:1.65; font-size:0.95rem;">
+            <li>AI Chatbot(1000 messages/month)</li>
+            <li>Hubspot Live chat</li>
+            <li>Hubspot Contact Forms</li>
+            <li>Hubspot Email Marketing</li>
+            <li>Meeting schedule</li>
+            <li>Creative Logos</li>
+            <li>premium Promotional Videos</li>
+            <li>Promotional Social Media Posts (Facebook, Instagram etc).
+          </ul>
+          <a href="services.html" style="display:inline-block; margin-top:10px; padding:10px 18px; border-radius:999px; background:linear-gradient(90deg,#00f7ff,#9d00ff); color:#0a0e23; font-weight:600; text-decoration:none; transition:all .3s ease;">Learn more →</a>
+        </div>
+      </article>
+      
+      <!-- (Baki saare cards upar wale pattern follow karenge - bas image src, headings, text change karna hoga) -->
+
+    </div>
+  </div>
+</section>
+
+<script>
+  // Hover effect (fashionable)
+  document.querySelectorAll(".service-card").forEach(card=>{
+    card.addEventListener("mouseenter",()=>{
+      card.style.transform="translateY(-8px)";
+      card.style.boxShadow="0 16px 35px rgba(0,247,255,0.25)";
+      card.querySelector("img").style.transform="scale(1.1)";
+    });
+    card.addEventListener("mouseleave",()=>{
+      card.style.transform="translateY(0)";
+      card.style.boxShadow="0 10px 25px rgba(0,0,0,0.35)";
+      card.querySelector("img").style.transform="scale(1)";
+    });
+  });
+</script>
+
+    <!-- Industries Section -->
+    <section class="industries" id="industries">
+        <div class="container">
+            <h2 class="section-title">Industries We Serve</h2>
+            <div class="industries-grid">
+                <div class="industry-item">
+                    <i class="fas fa-hospital"></i>
+                    <h3>Healthcare</h3>
+                </div>
+                <div class="industry-item">
+                    <i class="fas fa-university"></i>
+                    <h3>Finance</h3>
+                </div>
+                <div class="industry-item">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h3>Education</h3>
+                </div>
+                <div class="industry-item">
+                    <i class="fas fa-shopping-cart"></i>
+                    <h3>Retail</h3>
+                </div>
+                <div class="industry-item">
+                    <i class="fas fa-industry"></i>
+                    <h3>Manufacturing</h3>
+                </div>
+                <div class="industry-item">
+                    <i class="fas fa-truck"></i>
+                    <h3>Logistics</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section class="blog" id="blog">
+        <div class="container">
+            <h2 class="section-title">Latest Insights</h2>
+            <div class="blog-grid">
+                <div class="blog-card">
+                    <div class="blog-img">
+                        <i class="fas fa-lock-open fa-3x"></i>
+                    </div>
+                    <div class="blog-content">
+                        <h3>Cybersecurity Trends to Watch in 2023</h3>
+                        <p>Stay ahead of emerging threats with our analysis of the latest cybersecurity developments.</p>
+                        <a href="#">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="blog-card">
+                    <div class="blog-img">
+                        <i class="fas fa-cloud fa-3x"></i>
+                    </div>
+                    <div class="blog-content">
+                        <h3>Optimizing Cloud Infrastructure for Scale</h3>
+                        <p>Learn how to design cloud systems that grow with your business needs.</p>
+                        <a href="#">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="blog-card">
+                    <div class="blog-img">
+                        <i class="fas fa-robot fa-3x"></i>
+                    </div>
+                    <div class="blog-content">
+                        <h3>The Role of AI in Business Transformation</h3>
+                        <p>Discover how artificial intelligence is reshaping industries and creating new opportunities.</p>
+                        <a href="#">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+<section class="contact" id="contact">
+  <div class="container">
+    <h2 class="section-title">Get In Touch</h2>
+    <div class="contact-container">
+      
+      <!-- Left Side: Contact Info -->
+      <div class="contact-info">
+        <div class="info-item">
+          <i class="fas fa-map-marker-alt"></i>
+          <div>
+            <h3>Location</h3>
+            <p>1103 Marathon Ave, Pickering, ON L1X 0L7, Canada</p>
+          </div>
+        </div>
+        <div class="info-item">
+          <i class="fas fa-phone"></i>
+          <div>
+            <h3>Phone</h3>
+            <p style="color: white;">+1 (437) 993-7092</p>
+          </div>
+        </div>
+        <div class="info-item">
+          <i class="fas fa-envelope"></i>
+          <div>
+            <h3>Email</h3>
+            <p>trustedsolutionscanada@gmail.com</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Side: HubSpot Form -->
+      <div class="contact-form">
+        <script charset="utf-8" type="text/javascript" 
+          src="https://js.hsforms.net/forms/v2.js"></script>
+        <script>
+          hbspt.forms.create({
+            region: "na2",
+            portalId: "243596963",
+            formId: "af494728-381b-4c78-a670-8ac3cecf6e4e"
+          });
+        </script>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+ <!-- Trust Logos -->
+<section class="follow-us">
+  <div class="follow-us-inner">
+    <h3>Follow Us On</h3>
+    <div class="social-carousel">
+      <div class="social-track">
+        <!-- Social Media Icons - First Set -->
+        <a href="https://instagram.com" class="social-icon" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="#E1306C">
+            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+          </svg>
+        </a>
+        <a href="https://facebook.com" class="social-icon" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="#1877F2">
+            <path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/>
+          </svg>
+        </a>
+        <a href="https://linkedin.com" class="social-icon" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="#0A66C2">
+            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+          </svg>
+        </a>
+        <a href="https://fiverr.com" class="social-icon" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="#1DBF73">
+            <path d="M22.5 12.5c0-1.58-.875-2.95-2.148-3.6.154-.435.238-.905.238-1.4 0-2.21-1.71-3.998-3.818-3.998-.47 0-.92.084-1.336.25C14.818 2.415 13.51 1.5 12 1.5s-2.816.917-3.437 2.25c-.415-.165-.866-.25-1.336-.25-2.11 0-3.818 1.79-3.818 4 0 .494.083.964.237 1.4-1.272.65-2.147 2.018-2.147 3.6 0 1.495.782 2.798 1.942 3.486-.02.17-.032.34-.032.514 0 2.21 1.708 4 3.818 4 .47 0 .92-.086 1.335-.25.62 1.334 1.926 2.25 3.437 2.25 1.512 0 2.818-.916 3.437-2.25.415.163.865.248 1.336.248 2.11 0 3.818-1.79 3.818-4 0-.174-.012-.344-.033-.513 1.158-.687 1.943-1.99 1.943-3.484zm-6.616-3.334l-4.334 6.5c-.145.217-.382.334-.625.334-.143 0-.288-.04-.416-.126l-.115-.094-2.415-2.415c-.293-.293-.293-.768 0-1.06s.768-.294 1.06 0l1.77 1.767 3.825-5.74c.23-.345.696-.436 1.04-.207.346.23.44.696.21 1.04z"/>
+          </svg>
+        </a>
+        <a href="https://upwork.com" class="social-icon" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="#6FDA44">
+            <path d="M18.561 13.158c-1.102 0-2.135-.467-3.074-1.227l.228-1.076.008-.042c.207-1.143.849-3.06 2.839-3.06 1.492 0 2.703 1.212 2.703 2.703-.001 1.489-1.212 2.702-2.704 2.702zm0-8.14c-2.539 0-4.51 1.649-5.31 4.366-1.22-1.834-2.148-4.036-2.687-5.892H7.828v7.112c-.002 1.406-1.141 2.546-2.547 2.548-1.406-.002-2.543-1.143-2.545-2.548V3.492H0v7.112c0 2.914 2.37 5.303 5.281 5.303 2.913 0 5.283-2.389 5.283-5.303v-1.19c.529 1.107 1.182 2.229 1.974 3.221l-1.673 7.873h2.797l1.213-5.71c1.063.679 2.285 1.109 3.686 1.109 3 0 5.439-2.452 5.439-5.45 0-3-2.439-5.439-5.439-5.439z"/>
+          </svg>
+        </a>
+        <a href="https://wa.me/923189669802?text=Hello!%20How%20can%20I%20help%20you%20%3A%29" class="social-icon" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="#25D366">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+          </svg>
+        </a>
+        <a href="https://tiktok.com" class="social-icon" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="#000000">
+            <path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/>
+          </svg>
+        </a>
+        
+        <!-- Duplicate Set for Seamless Looping -->
+        <a href="https://instagram.com" class="social-icon" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="#E1306C">
+            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+          </svg>
+        </a>
+        <a href="https://facebook.com" class="social-icon" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="#1877F2">
+            <path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/>
+          </svg>
+        </a>
+        <a href="https://linkedin.com" class="social-icon" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="#0A66C2">
+            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+          </svg>
+        </a>
+        <a href="https://fiverr.com" class="social-icon" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="#1DBF73">
+            <path d="M22.5 12.5c0-1.58-.875-2.95-2.148-3.6.154-.435.238-.905.238-1.4 0-2.21-1.71-3.998-3.818-3.998-.47 0-.92.084-1.336.25C14.818 2.415 13.51 1.5 12 1.5s-2.816.917-3.437 2.25c-.415-.165-.866-.25-1.336-.25-2.11 0-3.818 1.79-3.818 4 0 .494.083.964.237 1.4-1.272.65-2.147 2.018-2.147 3.6 0 1.495.782 2.798 1.942 3.486-.02.17-.032.34-.032.514 0 2.21 1.708 4 3.818 4 .47 0 .92-.086 1.335-.25.62 1.334 1.926 2.25 3.437 2.25 1.512 0 2.818-.916 3.437-2.25.415.163.865.248 1.336.248 2.11 0 3.818-1.79 3.818-4 0-.174-.012-.344-.033-.513 1.158-.687 1.943-1.99 1.943-3.484zm-6.616-3.334l-4.334 6.5c-.145.217-.382.334-.625.334-.143 0-.288-.04-.416-.126l-.115-.094-2.415-2.415c-.293-.293-.293-.768 0-1.06s.768-.294 1.06 0l1.77 1.767 3.825-5.74c.23-.345.696-.436 1.04-.207.346.23.44.696.21 1.04z"/>
+          </svg>
+        </a>
+        <a href="https://upwork.com" class="social-icon" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="#6FDA44">
+            <path d="M18.561 13.158c-1.102 0-2.135-.467-3.074-1.227l.228-1.076.008-.042c.207-1.143.849-3.06 2.839-3.06 1.492 0 2.703 1.212 2.703 2.703-.001 1.489-1.212 2.702-2.704 2.702zm0-8.14c-2.539 0-4.51 1.649-5.31 4.366-1.22-1.834-2.148-4.036-2.687-5.892H7.828v7.112c-.002 1.406-1.141 2.546-2.547 2.548-1.406-.002-2.543-1.143-2.545-2.548V3.492H0v7.112c0 2.914 2.37 5.303 5.281 5.303 2.913 0 5.283-2.389 5.283-5.303v-1.19c.529 1.107 1.182 2.229 1.974 3.221l-1.673 7.873h2.797l1.213-5.71c1.063.679 2.285 1.109 3.686 1.109 3 0 5.439-2.452 5.439-5.45 0-3-2.439-5.439-5.439-5.439z"/>
+          </svg>
+        </a>
+        <a href="https://wa.me/923189669802?text=Hello!%20How%20can%20I%20help%20you%20%3A%29" class="social-icon" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="#25D366">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+          </svg>
+        </a>
+        <a href="https://tiktok.com" class="social-icon" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="#000000">
+            <path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .follow-us {
+    padding: 4rem 0;
+    background: #f8f9fa;
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .follow-us-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    position: relative;
+  }
+  
+  .follow-us h3 {
+    text-align: center;
+    font-size: 1.8rem;
+    color: #333;
+    margin-bottom: 2.5rem;
+    font-weight: 600;
+  }
+  
+  .social-carousel {
+    overflow: hidden;
+    position: relative;
+    width: 100%;
+  }
+  
+  .social-track {
+    display: flex;
+    gap: 3rem;
+    align-items: center;
+    width: max-content;
+    animation: scroll 20s linear infinite;
+    will-change: transform;
+  }
+  
+  .social-icon {
+    flex: 0 0 auto;
+    width: 70px;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    border-radius: 50%;
+    background: white;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  }
+  
+  .social-icon svg {
+    width: 60%;
+    height: 60%;
+  }
+  
+  .social-icon:hover {
+    transform: scale(1.15) translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+  }
+  
+  @keyframes scroll {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      transform: translateX(-50%);
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .social-icon {
+      width: 60px;
+      height: 60px;
+    }
+    
+    .social-track {
+      gap: 2rem;
+    }
+    
+    .follow-us h3 {
+      font-size: 1.5rem;
+    }
+  }
+</style>
+
+<script>
+  // Pause animation on hover
+  const carousel = document.querySelector('.social-carousel');
+  const track = document.querySelector('.social-track');
+  
+  carousel.addEventListener('mouseenter', () => {
+    track.style.animationPlayState = 'paused';
+  });
+  
+  carousel.addEventListener('mouseleave', () => {
+    track.style.animationPlayState = 'running';
+  });
+</script>
+
+
+    
+
+
+
+    <div style="width:100%;max-width:1200px;height:420px;margin:20px auto;border-radius:10px;overflow:hidden;box-shadow:0 6px 20px rgba(0,0,0,0.12);">
+  <iframe 
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2952.596411049947!2d-79.12014677820153!3d43.87482873181586!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89d4d8aed28118ff%3A0xa27570aeacc49655!2s1103%20Marathon%20Ave%2C%20Pickering%2C%20ON%20L1X%200L7%2C%20Canada!5e0!3m2!1sen!2s!4v1753976544066!5m2!1sen!2s" 
+    width="100%" 
+    height="100%" 
+    style="border:0;" 
+    allowfullscreen="" 
+    loading="lazy"
+    referrerpolicy="no-referrer-when-downgrade">
+  </iframe>
+</div>
+
+
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <a href="#" class="footer-logo">Trusted<span>Solutions</span></a>
+                    <p>Empowering businesses with innovative technology solutions that drive growth and digital transformation.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#industries">Industries</a></li>
+                        <li><a href="#blog">Blog</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#">Cloud Solutions</a></li>
+                        <li><a href="#">Cybersecurity</a></li>
+                        <li><a href="#">AI & Automation</a></li>
+                        <li><a href="#">Data Analytics</a></li>
+                        <li><a href="#">IT Consulting</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 1103 Marathon Ave, Pickering, ON L1X 0L7, Canada</li>
+                        <li><i class="fas fa-phone"></i> +1 (437) 993-7092</li>
+                        <li><i class="fas fa-envelope"></i> trustedsolutionscanada@gmail.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 Trusted Solutions Canada. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+  <!-- WhatsApp Float Button -->
+  <a href="https://wa.me/14379937092?text=Hello!%20How%20can%20I%20help%20you%20%3A%29" 
+     class="whatsapp-float" 
+     target="_blank" 
+     aria-label="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+    <script>
+
+     
+
+
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const navMenu = document.getElementById('navMenu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            mobileMenuBtn.innerHTML = navMenu.classList.contains('active') ? 
+                '<i class="fas fa-times"></i>' : '<i class="fas fa-bars"></i>';
+        });
+
+        // Smooth Scrolling for Navigation Links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    // Close mobile menu if open
+                    if (navMenu.classList.contains('active')) {
+                        navMenu.classList.remove('active');
+                        mobileMenuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+                    }
+                    
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Simple form submission handling
+        const hubspotForm = document.getElementById('hubspotForm');
+        if (hubspotForm) {
+            hubspotForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                alert('Thank you for your message! In a real implementation, this would connect to HubSpot.');
+                this.reset();
+            });
+        }
+
+        // Add scroll animation to elements
+        function animateOnScroll() {
+            const elements = document.querySelectorAll('.service-card, .industry-item, .blog-card, .icon-box');
+            
+            elements.forEach(element => {
+                const position = element.getBoundingClientRect();
+                
+                // If element is in viewport
+                if(position.top < window.innerHeight - 100) {
+                    element.style.opacity = 1;
+                    element.style.transform = 'translateY(0)';
+                }
+            });
+        }
+
+        // Initialize elements for animation
+        document.querySelectorAll('.service-card, .industry-item, .blog-card, .icon-box').forEach(element => {
+            element.style.opacity = 0;
+            element.style.transform = 'translateY(20px)';
+            element.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+        });
+
+        // Listen for scroll events
+        window.addEventListener('scroll', animateOnScroll);
+        // Initial check on page load
+        window.addEventListener('load', animateOnScroll);
+    </script>
+</body>
+</html>
